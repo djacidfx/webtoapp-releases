@@ -7,6 +7,8 @@
 Use GitHub's private reporting channel: go to the **Security** tab of this repository and choose **Report a vulnerability**
 (<https://github.com/djacidfx/webtoapp-releases/security/advisories/new>). Only the maintainer and you can see the report.
 
+**If the "Report a vulnerability" button is not shown** (private reporting not enabled for this repository): open a new issue using the *Security contact request* form, with **no technical details at all** - only that you have a security report. The maintainer will answer in that issue with a private channel. Never put details, proof-of-concept code or affected-system information in a public issue.
+
 Please include: the Studio version and how you installed it, your operating system, what you observed, and the smallest steps that reproduce it.
 Use disposable data. **Never send** signing keys or certificates, passwords, tokens, update keys, customer data or other people's private information.
 
