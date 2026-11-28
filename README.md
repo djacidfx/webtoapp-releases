@@ -110,7 +110,7 @@ Comprehensive internal feature checklist and capability tracker reflecting all f
 ### 2. Multi-Platform Target Export Engines
 - [x] **Windows Executables (`.exe`)**:
   - [x] Powered by Microsoft Edge WebView2 runtime (~14 MB footprint vs 150MB+ Electron wrappers)
-  - [x] Standalone Edition (self-contained, zero dependencies, runs immediately on any Windows 10/11 PC)
+  - [x] Standalone Edition (embedded .NET runtime; requires the WebView2 Runtime, preinstalled on Windows 11 and updated Windows 10)
   - [x] Lightweight Edition (compact download utilizing shared .NET 8 Desktop Runtime)
   - [x] Inno Setup installer script generator (`.iss` with desktop shortcuts, start menu, and uninstaller)
   - [x] System tray minimization with custom context menu (Open / Exit)
@@ -386,7 +386,7 @@ All release binaries are cryptographically signed, SHA-256 hashed, and independe
 
 | Distribution Package | Target Platform | Security Status | VirusTotal Verification |
 |---|---|:---:|:---:|
-| **`WebToApp-Studio-v1.6.1.zip`**<br><sub>`203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf`</sub> | Windows Standalone (Zero-Config Zip) | :white_check_mark: Clean | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf) |
+| **`WebToApp-Studio-v1.6.1.zip`**<br><sub>`203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf`</sub> | Windows Standalone (embedded .NET; needs WebView2 Runtime) | :white_check_mark: Clean | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf) |
 | **`WebToApp-Studio-v1.6.1-Lightweight.zip`**<br><sub>`aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a`</sub> | Windows Lightweight (Requires .NET 8) | :white_check_mark: Clean | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a) |
 | **`WebToApp-Studio-Pro_1.6.1_amd64.deb`**<br><sub>`92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037`</sub> | Ubuntu / Debian (.deb) | :white_check_mark: Clean | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037) |
 | **`WebToApp-Studio-Pro-Linux-x64-v1.6.1-Portable.tar.gz`**<br><sub>`1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e`</sub> | Linux x64 (.tar.gz) | :white_check_mark: Clean | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e) |
@@ -402,9 +402,9 @@ All release binaries are cryptographically signed, SHA-256 hashed, and independe
 
 #### Which Windows Download Should I Choose?
 * **:sparkles: Standalone Edition (`WebToApp-Studio-v1.6.1.zip`) [Recommended]**:  
-  Completely self-contained with embedded .NET runtime. **Zero installation or runtime dependencies required** — simply extract the zip archive and double-click `WebToExe.Studio.exe` to run immediately on any Windows 10/11 PC without ever seeing a missing .NET runtime prompt!
+  Self-contained with an embedded .NET runtime, so **no separate .NET installation is needed**. It still requires the **Microsoft Edge WebView2 Runtime** (preinstalled on Windows 11 and updated Windows 10; see above). Extract the zip archive and double-click `WebToExe.Studio.exe`.
 * **:feather: Lightweight Edition (`WebToApp-Studio-v1.6.1-Lightweight.zip`)**:  
-  Ultra-compact download (**28.75 MB**). Designed for users who already have or prefer to use a shared system-wide .NET runtime:
+  Smaller download (**43.6 MB**, versus 95.4 MB for the Standalone edition; sizes taken from the v1.6.1 release assets). Designed for users who already have or prefer to use a shared system-wide .NET runtime:
   * **Operating System**: Windows 10 (Build 1809+) or Windows 11 (64-bit)
   * **Required Runtime**: **[Microsoft .NET 8.0 Desktop Runtime (x64)](https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe)** *(Important: You must install the **Desktop** Runtime, not just the base console or ASP.NET Core runtime).*
   * **Web Engine**: Microsoft Edge WebView2 Evergreen Runtime (standard on modern Windows).
@@ -413,7 +413,7 @@ All release binaries are cryptographically signed, SHA-256 hashed, and independe
 > **Saw the "You must install or update .NET to run this application" popup?**  
 > If you run the **Lightweight edition** on a computer that does not have the .NET 8 Desktop Runtime installed yet, Windows will prompt you to install it:
 > 1. Click **"Download it now"** in the Windows dialog (or download directly from the official [Microsoft .NET 8.0 Desktop Runtime x64 Installer](https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe)), run the installer, and then launch `WebToExe.Studio.exe`.
-> 2. **Alternatively**, download the **Standalone Edition** (`WebToApp-Studio-v1.6.1.zip`), which has zero prerequisites and works out of the box with no installations!
+> 2. **Alternatively**, download the **Standalone Edition** (`WebToApp-Studio-v1.6.1.zip`), which embeds .NET (the WebView2 Runtime is still required).
 
 ### Target Output Environments
 * **Windows Executables**: Windows 10 / 11 (64-bit) with WebView2 Runtime

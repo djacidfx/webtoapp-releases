@@ -1,0 +1,51 @@
+name: Studio feature request
+description: Suggest an improvement to WebToApp Studio Pro or the apps it generates.
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include secrets, keys, certificates, customer data or private source code.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Studio user interface
+        - Windows executable
+        - Android
+        - Linux
+        - PWA
+        - WordPress companion
+        - Code signing / packaging
+        - Updates
+        - Documentation
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Platforms this matters for
+      multiple: true
+      options:
+        - Windows
+        - Android
+        - Linux
+        - PWA
+        - WordPress
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem first, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds you tried
