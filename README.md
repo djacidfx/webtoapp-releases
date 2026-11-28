@@ -386,10 +386,10 @@ Every release file has a published SHA-256 digest. The v1.6.1 executables are **
 
 | Distribution Package | Target Platform | Security Status | VirusTotal Verification |
 |---|---|:---:|:---:|
-| **`WebToApp-Studio-v1.6.1.zip`**<br><sub>`203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf`</sub> | Windows Standalone (embedded .NET; needs WebView2 Runtime) | :mag: See report | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf) |
-| **`WebToApp-Studio-v1.6.1-Lightweight.zip`**<br><sub>`aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a`</sub> | Windows Lightweight (Requires .NET 8) | :mag: See report | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a) |
-| **`WebToApp-Studio-Pro_1.6.1_amd64.deb`**<br><sub>`92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037`</sub> | Ubuntu / Debian (.deb) | :mag: See report | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037) |
-| **`WebToApp-Studio-Pro-Linux-x64-v1.6.1-Portable.tar.gz`**<br><sub>`1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e`</sub> | Linux x64 (.tar.gz) | :mag: See report | [Inspect 70+ Engines &rarr;](https://www.virustotal.com/gui/file/1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e) |
+| **`WebToApp-Studio-v1.6.1.zip`**<br><sub>`203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf`</sub> | Windows Standalone (embedded .NET; needs WebView2 Runtime) | :mag: See report | [View report &rarr;](https://www.virustotal.com/gui/file/203e12e399db8d781bc9f408d3f4dfa012986965ba84547939597b075c5d20bf) |
+| **`WebToApp-Studio-v1.6.1-Lightweight.zip`**<br><sub>`aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a`</sub> | Windows Lightweight (Requires .NET 8) | :mag: See report | [View report &rarr;](https://www.virustotal.com/gui/file/aeb9d990b1fb2d8af62a8682d53b5bb9a2036547caf7111dd2f14b6f692b312a) |
+| **`WebToApp-Studio-Pro_1.6.1_amd64.deb`**<br><sub>`92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037`</sub> | Ubuntu / Debian (.deb) | :mag: See report | [View report &rarr;](https://www.virustotal.com/gui/file/92e4e4569f81e27d137fadc02c66d7250a32df4faca59d9ce0d3a90a4a0e7037) |
+| **`WebToApp-Studio-Pro-Linux-x64-v1.6.1-Portable.tar.gz`**<br><sub>`1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e`</sub> | Linux x64 (.tar.gz) | :mag: See report | [View report &rarr;](https://www.virustotal.com/gui/file/1c234b3c265176443e1eaa29454c5bd0652fcf21226610c4c927baba39fe2a8e) |
 
 ---
 

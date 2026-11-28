@@ -1,0 +1,17 @@
+name: Security contact request (no details!)
+description: Use ONLY if the private "Report a vulnerability" option is unavailable. Do not describe the problem here.
+labels: ["security-contact"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not write any technical detail, proof of concept, affected URL, key, token or personal data in this public issue.**
+        State only that you have a security report. The maintainer will reply here with a private way to send it, and this issue will then be closed.
+        Preferred route: the **Security** tab -> **Report a vulnerability** (<https://github.com/djacidfx/webtoapp-releases/security/advisories/new>).
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have not included any details of the vulnerability in this issue.
+          required: true
