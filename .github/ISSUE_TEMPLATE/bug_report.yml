@@ -1,0 +1,93 @@
+name: Studio bug report
+description: Something in WebToApp Studio Pro, or in an app it generated, does not work as expected.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Do not post secrets**: no signing keys or certificates, passwords, tokens, update keys, customer data or private source code. Remove personal paths and usernames from logs and screenshots.
+        **Security problems must not be filed here** - see the [security policy](https://github.com/djacidfx/webtoapp-releases/security/policy).
+  - type: input
+    id: studio-version
+    attributes:
+      label: Studio version
+      description: Shown in the Studio (About) or in the file name you downloaded, e.g. 1.6.1.
+    validations:
+      required: true
+  - type: dropdown
+    id: install-type
+    attributes:
+      label: How did you install Studio?
+      options:
+        - Windows Standalone zip
+        - Windows Lightweight zip (needs the .NET Desktop Runtime)
+        - Ubuntu / Debian .deb
+        - Linux portable .tar.gz
+        - Built from source
+        - Other (describe below)
+    validations:
+      required: true
+  - type: input
+    id: host-os
+    attributes:
+      label: Host operating system
+      description: "Windows: edition and build (e.g. Windows 11 23H2). Linux: distribution and version, desktop environment, X11 or Wayland."
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target platform being built or run
+      multiple: true
+      options:
+        - Windows executable
+        - MSIX package
+        - Android project / APK / AAB
+        - Linux (.deb / portable)
+        - PWA bundle
+        - WordPress companion plugin
+        - Studio itself (not a generated app)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from a new project if you can, and say whether the content is a URL or a local folder.
+      placeholder: |
+        1. Open Studio and choose ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitised logs or error text
+      description: Paste only the relevant lines. Redact paths, usernames, URLs that identify private systems and any token.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here. Check them for private information first.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed secrets, keys, certificates, customer data and private paths from everything above.
+          required: true
+        - label: This is not a security vulnerability (those go through the security policy).
+          required: true
