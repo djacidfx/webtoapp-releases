@@ -1,0 +1,9 @@
+# downloaded verification artifacts must never be committed
+*.zip
+*.deb
+*.tar.gz
+*.7z
+*.exe
+*.dll
+*.msix
+*.nupkg
