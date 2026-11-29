@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (confidential)
+    url: https://github.com/djacidfx/webtoapp-releases/security/policy
+    about: Do not open a public issue for a vulnerability. Follow the security policy.
+  - name: Documentation and guides
+    url: https://github.com/djacidfx/webtoapp-releases/wiki
+    about: User guides, quick start and troubleshooting.
