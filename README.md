@@ -1,5 +1,10 @@
 # WebToApp Studio Pro :rocket:
 
+[![Development Status](https://img.shields.io/badge/Status-Active%20Development-orange?style=for-the-badge)](https://github.com/djacidfx/webtoapp-releases/issues)
+
+> [!IMPORTANT]
+> **Active development and release qualification are ongoing.** Existing published downloads remain available under [Releases](https://github.com/djacidfx/webtoapp-releases/releases). Upcoming builds are not considered production-ready until their testing and release checks are complete. For progress and known issues, see [Issues](https://github.com/djacidfx/webtoapp-releases/issues).
+
 > **Donationware Cross-Platform Web-to-Desktop & Mobile Packaging Engine**  
 > Turn any Website URL or Local Static HTML5/CSS/JS Folder into Standalone Windows Executables, Google Play Android Apps, and Ubuntu Linux Debian Packages.
 
